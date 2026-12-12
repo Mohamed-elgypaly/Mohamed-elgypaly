@@ -28,7 +28,7 @@ I audit web applications, APIs, authentication flows, and network infrastructure
 - **Telecom Core Network (`GSMA IR.21` / `SS7` & `Diameter`) Exposure:** Responsibly disclosed exposed roaming and core-network infrastructure documentation; formally acknowledged and remediated by the telecom operator's Threat Intelligence team.
 - **OAuth2 & WebSocket Step-Up Authentication Bypass:** Identified session-state desynchronization across REST and WebSocket endpoints allowing unrevoked bearer tokens to bypass step-up verification boundaries.
 - **Edge `F5 ASM WAF` Routing & Cloud Access Control:** Reported HTTP Host-header routing differentials, unauthenticated gateway abuse paths, and exposed cloud database configurations.
-- **Upstream Open-Source Security (`Primex-tech-labs/codepilot`):** Merged Fernet OAuth token-at-rest encryption and open-redirect regression test suites ([PR #71](https://github.com/Primex-tech-labs/codepilot/pull/71)) into `main`.
+- **Upstream Open-Source Security (`Primex-tech-labs/codepilot`):** Merged Fernet OAuth token-at-rest encryption and open-redirect regression test suites ([PR #71](https://github.com/Primex-tech-labs/codepilot/pull/71)) into `main`, plus GitHub Actions supply-chain commit-SHA pinning ([PR #86](https://github.com/Primex-tech-labs/codepilot/pull/86)).
 
 ---
 
